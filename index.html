@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nexal 3D: Ultra-HD 4K Medical, Anatomical &amp; Rigged 3D Stock Visuals</title>
-  <meta name="description" content="Nexal 3D produces ultra-HD 4K medical animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D models in ProRes 4444 alpha channel, .blend, and .fbx formats." />
+  <meta name="description" content="Nexal 3D produces ultra-HD 4K medical animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D characters & animals in ProRes 4444 alpha channel, .blend, and .fbx formats." />
   <meta name="keywords" content="Nexal 3D, 4K medical animation, anatomical 3D stock visuals, ProRes 4444 alpha channel, rigged 3D assets, Blender models, FBX game assets, VR medical training" />
   <meta name="author" content="Nexal 3D" />
   <meta name="robots" content="index, follow" />
@@ -12,7 +12,7 @@
   <!-- Open Graph / Social SEO -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Nexal 3D: Ultra-HD 4K Medical, Anatomical & Rigged 3D Stock Visuals" />
-  <meta property="og:description" content="Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D models engineered for broadcast, medical education, VR training, and commercial post-production." />
+  <meta property="og:description" content="Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D characters & animals engineered for broadcast, medical education, VR training, and game development." />
 
   <!-- Google Fonts: Inter & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,7 +49,7 @@
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Nexal 3D",
-    "description": "Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D models engineered for broadcast, medical education, VR training, and commercial post-production.",
+    "description": "Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D characters & animals engineered for broadcast, medical education, VR training, and game development.",
     "sameAs": [
       "https://www.pond5.com/artist/nexal_3d",
       "https://stock.adobe.com/in/contributor/213389574/alpha3d",
@@ -63,7 +63,7 @@
   </script>
 
   <style>
-    /* Subtle scientific grid pattern */
+    /* Subtle scientific & 3D viewport grid pattern */
     .scientific-grid {
       background-size: 40px 40px;
       background-image:
@@ -76,11 +76,18 @@
         linear-gradient(to right, rgba(6, 182, 212, 0.08) 1px, transparent 1px),
         linear-gradient(to bottom, rgba(20, 184, 166, 0.08) 1px, transparent 1px);
     }
+
+    .viewport-grid {
+      background-size: 24px 24px;
+      background-image:
+        linear-gradient(to right, rgba(34, 211, 238, 0.09) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(34, 211, 238, 0.09) 1px, transparent 1px);
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-studioBg dark:text-slate-100 antialiased selection:bg-cyan-500/20 selection:text-cyan-400 transition-colors duration-200">
 
-  <!-- Top Navigation Bar -->
+  <!-- SECTION 1: STICKY TOP NAVIGATION BAR -->
   <header class="sticky top-0 z-50 border-b border-slate-200/80 dark:border-studioBorder bg-white/90 dark:bg-studioBg/90 backdrop-blur-md">
     <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
       <!-- Brand Identity: Strictly "Nexal 3D" -->
@@ -100,9 +107,9 @@
 
       <!-- Desktop Anchor Links -->
       <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <a href="#showreel" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Showreel</a>
+        <a href="#showcase" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Showreels &amp; 3D Models</a>
         <a href="#marketplaces" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Marketplaces</a>
-        <a href="#specifications" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Specifications</a>
+        <a href="#specs" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Specs</a>
         <a href="#commission" class="hover:text-cyan-600 dark:hover:text-holoBright transition-colors">Custom Commission</a>
       </nav>
 
@@ -110,19 +117,17 @@
       <div class="flex items-center gap-2.5">
         <!-- Theme Toggle Button -->
         <button id="theme-toggle" type="button" aria-label="Toggle Light or Dark Theme" class="rounded-xl border border-slate-200 dark:border-studioBorder bg-slate-100 dark:bg-studioCard p-2.5 text-slate-600 dark:text-slate-300 hover:border-cyan-500/50 transition">
-          <!-- Sun Icon (shown in dark mode) -->
           <svg id="icon-sun" class="h-4 w-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <circle cx="12" cy="12" r="5"></circle>
             <path stroke-linecap="round" d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path>
           </svg>
-          <!-- Moon Icon (shown in light mode) -->
           <svg id="icon-moon" class="h-4 w-4 block dark:hidden text-slate-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"></path>
           </svg>
         </button>
 
         <a href="#marketplaces" class="inline-flex items-center gap-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 dark:bg-holoCyan dark:hover:bg-holoBright px-4 py-2.5 text-sm font-semibold text-white dark:text-slate-950 shadow-sm transition">
-          <span>Browse Catalog</span>
+          <span>Explore Catalog</span>
         </a>
 
         <!-- Mobile Hamburger Button -->
@@ -137,21 +142,21 @@
     <!-- Mobile Navigation Drawer -->
     <div id="mobile-menu" class="hidden border-t border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard px-4 py-3 md:hidden">
       <div class="flex flex-col space-y-2 text-sm font-medium">
-        <a href="#showreel" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Showreel</a>
+        <a href="#showcase" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Showreels &amp; 3D Models</a>
         <a href="#marketplaces" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Marketplaces</a>
-        <a href="#specifications" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Specifications</a>
+        <a href="#specs" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Specs</a>
         <a href="#commission" class="mobile-link rounded-lg px-3 py-2 hover:bg-slate-100 dark:hover:bg-white/5">Custom Commission</a>
       </div>
     </div>
   </header>
 
   <main>
-    <!-- SECTION 1: HERO HEADER -->
+    <!-- SECTION 2: HERO HEADER -->
     <section class="relative overflow-hidden scientific-grid border-b border-slate-200 dark:border-studioBorder pt-14 pb-16 sm:pt-20 sm:pb-24">
       <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
         <div class="inline-flex items-center gap-2 rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3.5 py-1.5 font-mono text-xs font-medium text-cyan-700 dark:text-holoBright mb-6">
           <span class="h-2 w-2 rounded-full bg-cyan-500 dark:bg-holoBright"></span>
-          <span>Nexal 3D Official Portfolio &amp; Licensing Hub</span>
+          <span>4K UHD Stock Motion • Rigged 3D Assets • Commercial Licensing</span>
         </div>
 
         <h1 class="text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-5xl lg:text-[3.25rem] leading-[1.15]">
@@ -159,7 +164,7 @@
         </h1>
 
         <p class="mt-6 max-w-3xl text-base leading-relaxed text-slate-600 dark:text-slate-300 sm:text-lg">
-          Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D models engineered for broadcast, medical education, VR training, and commercial post-production.
+          Production-ready 3D animations, anatomical visualizations, rehabilitation exercise loops, and rigged 3D characters &amp; animals engineered for broadcast, medical education, VR training, and game development.
         </p>
 
         <!-- Structured 3-Bullet Feature Highlight List -->
@@ -186,79 +191,288 @@
 
         <!-- Primary Hero CTAs -->
         <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-          <a href="#marketplaces" class="inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 dark:bg-holoCyan dark:hover:bg-holoBright px-6 py-3.5 text-base font-bold text-white dark:text-slate-950 shadow-sm transition">
-            <span>Explore Official Marketplaces</span>
+          <a href="#showcase" class="inline-flex items-center justify-center gap-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 dark:bg-holoCyan dark:hover:bg-holoBright px-6 py-3.5 text-base font-bold text-white dark:text-slate-950 shadow-sm transition">
+            <span>Watch Reels &amp; Inspect 3D</span>
             <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14.752 11.168l-3.197-2.132A1 1 0 0010 9.87v4.263a1 1 0 001.555.832l3.197-2.132a1 1 0 000-1.664z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
           </a>
-          <a href="#commission" class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 dark:border-studioBorder bg-white dark:bg-studioCard hover:border-cyan-500 dark:hover:border-holoBright px-6 py-3.5 text-base font-semibold text-slate-800 dark:text-white transition">
-            <span>Inquire for Custom 3D Animations</span>
+          <a href="#marketplaces" class="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-300 dark:border-studioBorder bg-white dark:bg-studioCard hover:border-cyan-500 dark:hover:border-holoBright px-6 py-3.5 text-base font-semibold text-slate-800 dark:text-white transition">
+            <span>Browse 6 Marketplaces</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: NATIVE VIDEO SHOWREEL & INTERACTIVE RENDER PASS INSPECTOR -->
-    <section id="showreel" class="py-16 sm:py-20 border-b border-slate-200 dark:border-studioBorder">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+    <!-- SECTION 3: SHOWREELS & INTERACTIVE 3D MODELS (CLICK-TO-LOAD LITE CARDS) -->
+    <section id="showcase" class="py-16 sm:py-24 border-b border-slate-200 dark:border-studioBorder">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
           <div>
-            <span class="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-600 dark:text-holoBright">Interactive Render Pass Preview</span>
-            <h2 class="mt-1.5 text-2xl font-extrabold tracking-tight text-slate-900 dark:text-white sm:text-3xl">Nexal 3D Official Showreel</h2>
+            <span class="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-600 dark:text-holoBright">On-Demand Media &amp; WebGL Inspection</span>
+            <h2 class="mt-1.5 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Nexal 3D Showreels &amp; Real-Time 3D Assets</h2>
+            <p class="mt-2 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300">
+              Click any video reel or interactive 3D viewport below to inspect animation cycles, facial blendshapes, and real-time mesh topology directly in your browser.
+            </p>
           </div>
-          <a href="https://www.youtube.com/@nexal3d" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 rounded-xl border border-red-500/30 bg-red-500/10 hover:bg-red-600 hover:text-white px-4 py-2.5 text-sm font-semibold text-red-600 dark:text-red-400 transition">
+          <a href="https://www.youtube.com/@nexal3d" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 rounded-xl border border-red-500/30 bg-red-500/10 hover:bg-red-600 hover:text-white px-4 py-2.5 text-sm font-semibold text-red-600 dark:text-red-400 transition shrink-0">
             <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
               <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
             </svg>
-            <span>Watch Full Showreel on Nexal 3D YouTube</span>
+            <span>Nexal 3D YouTube Channel</span>
           </a>
         </div>
 
-        <!-- Render Mode Switcher Tabs -->
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-5" role="tablist" aria-label="Showreel Render Pass Modes">
-          <button type="button" data-pass="alpha" class="pass-btn active flex flex-col items-start rounded-xl border-2 border-cyan-500 bg-cyan-500/10 p-3.5 text-left transition">
-            <span class="font-mono text-[11px] font-semibold uppercase text-cyan-700 dark:text-holoBright">Pass 01 • ProRes 4444</span>
-            <span class="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">Anatomical Alpha Pass</span>
-          </button>
-          <button type="button" data-pass="topology" class="pass-btn flex flex-col items-start rounded-xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-3.5 text-left hover:border-cyan-500/50 transition">
-            <span class="font-mono text-[11px] font-semibold uppercase text-slate-500 dark:text-slate-400">Pass 02 • .blend / .fbx</span>
-            <span class="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">Skeletal &amp; Muscular Topology</span>
-          </button>
-          <button type="button" data-pass="rehab" class="pass-btn flex flex-col items-start rounded-xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-3.5 text-left hover:border-cyan-500/50 transition">
-            <span class="font-mono text-[11px] font-semibold uppercase text-slate-500 dark:text-slate-400">Pass 03 • 60 FPS Loop</span>
-            <span class="mt-0.5 text-sm font-bold text-slate-900 dark:text-white">Holographic VR Rehabilitation Loop</span>
-          </button>
-        </div>
-
-        <!-- Native HTML5 Canvas Showreel Stage -->
-        <div class="overflow-hidden rounded-2xl border border-slate-200 dark:border-studioBorder bg-slate-950 shadow-lg">
-          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 bg-slate-900/90 px-4 py-2.5 font-mono text-xs text-slate-300">
-            <div class="flex items-center gap-2">
-              <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
-              <span id="stage-label" class="font-semibold text-white">NEXAL_3D_ANATOMICAL_ALPHA_4K.MOV</span>
-            </div>
-            <div class="flex items-center gap-4">
-              <span id="stage-meta" class="text-cyan-400">3840×2160 • RGBA • PRE-KEYED</span>
-              <button id="toggle-playback" type="button" class="rounded bg-slate-800 hover:bg-slate-700 px-2.5 py-1 text-[11px] font-semibold text-white transition">
-                Pause
-              </button>
-            </div>
+        <!-- SUBSECTION A: 4K ANIMATION & RIGGING SHOWREELS (2x2 Grid) -->
+        <div class="mb-16">
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">4K Animation &amp; Rigging Showreels</h3>
+            <span class="font-mono text-xs text-slate-500 dark:text-slate-400">Click thumbnail to stream</span>
           </div>
 
-          <div class="relative w-full h-64 sm:h-80 md:h-96">
-            <canvas id="showreel-canvas" class="block w-full h-full"></canvas>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- YouTube Card 1 -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-youtube relative aspect-video w-full bg-slate-950 cursor-pointer group overflow-hidden" data-yt-id="RbRICh8rzNs" data-yt-title="Held in Hand | Left + Right Grocery Grip Pack">
+                <img src="https://img.youtube.com/vi/RbRICh8rzNs/hqdefault.jpg" alt="Held in Hand | Left + Right Grocery Grip Pack - Nexal 3D" loading="lazy" width="480" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/25 transition-colors flex items-center justify-center">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Play Video</span>
+                  </span>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Held in Hand | Left + Right Grocery Grip Pack</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Nexal 3D • Rigged Hand &amp; Prop Pose Pack</p>
+                </div>
+                <a href="https://youtu.be/RbRICh8rzNs" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  YouTube ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- YouTube Card 2 -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-youtube relative aspect-video w-full bg-slate-950 cursor-pointer group overflow-hidden" data-yt-id="nFMWULNYmKE" data-yt-title="Stylized Alligator Rig + 40 Facial Blendshapes">
+                <img src="https://img.youtube.com/vi/nFMWULNYmKE/hqdefault.jpg" alt="Stylized Alligator Rig + 40 Facial Blendshapes - Nexal 3D" loading="lazy" width="480" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/25 transition-colors flex items-center justify-center">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Play Video</span>
+                  </span>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Stylized Alligator Rig + 40 Facial Blendshapes</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Nexal 3D • Full Body &amp; Facial Rigging</p>
+                </div>
+                <a href="https://youtu.be/nFMWULNYmKE" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  YouTube ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- YouTube Card 3 -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-youtube relative aspect-video w-full bg-slate-950 cursor-pointer group overflow-hidden" data-yt-id="NRdRaMIobgc" data-yt-title="Cartoon Elephant 3D Asset | Game Ready">
+                <img src="https://img.youtube.com/vi/NRdRaMIobgc/hqdefault.jpg" alt="Cartoon Elephant 3D Asset | Game Ready - Nexal 3D" loading="lazy" width="480" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/25 transition-colors flex items-center justify-center">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Play Video</span>
+                  </span>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Cartoon Elephant 3D Asset | Game Ready</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Nexal 3D • Optimized Character &amp; Animation</p>
+                </div>
+                <a href="https://youtu.be/NRdRaMIobgc" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  YouTube ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- YouTube Card 4 -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-youtube relative aspect-video w-full bg-slate-950 cursor-pointer group overflow-hidden" data-yt-id="eKYCXn9t6ec" data-yt-title="Utility SUV Showreel | 32 Animations">
+                <img src="https://img.youtube.com/vi/eKYCXn9t6ec/hqdefault.jpg" alt="Utility SUV Showreel | 32 Animations - Nexal 3D" loading="lazy" width="480" height="360" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+                <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/25 transition-colors flex items-center justify-center">
+                  <span class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    <span>Play Video</span>
+                  </span>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Utility SUV Showreel | 32 Animations</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Nexal 3D • Vehicle Rig &amp; Mechanical Cycles</p>
+                </div>
+                <a href="https://youtu.be/eKYCXn9t6ec" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  YouTube ↗
+                </a>
+              </div>
+            </article>
           </div>
         </div>
 
-        <!-- Exact Required Showreel Sub-Caption -->
-        <p class="mt-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          <strong class="font-semibold text-slate-900 dark:text-white">Nexal 3D Official Showreel</strong> — Multi-pass 4K anatomical systems, skeletal/muscular overlays, physical rehabilitation cycles, and real-time rigged 3D assets.
-        </p>
+        <!-- SUBSECTION B: INTERACTIVE REAL-TIME 3D ASSETS (2x2 Grid of Click-to-Load Sketchfab Viewers) -->
+        <div>
+          <div class="flex items-center justify-between mb-5">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white">Interactive Real-Time 3D Assets</h3>
+            <span class="font-mono text-xs text-slate-500 dark:text-slate-400">360° Orbit, Wireframe &amp; Animation Inspector</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Sketchfab Card 1: Metro Train -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-sketchfab relative aspect-video w-full bg-[#09111E] viewport-grid cursor-pointer group overflow-hidden"
+                   data-skfb-hash="76a8d700506945bfbc60d2c95b25d3fe"
+                   data-skfb-title="Metro Train 3D Asset | Game Ready - Nexal 3D">
+                <!-- Optional local WebP preview with graceful fallback -->
+                <img src="assets/metro-train.webp" alt="Metro Train 3D Asset | Game Ready - Nexal 3D" loading="lazy" width="800" height="450"
+                     onerror="this.style.display='none'"
+                     class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-300" />
+                <!-- Stylized 3D Wireframe Backdrop & CTA Overlay -->
+                <div class="relative z-10 h-full w-full flex flex-col items-center justify-center p-6 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-slate-950/30 text-center">
+                  <div class="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-400/40 bg-cyan-500/15 text-holoBright shadow-inner">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                      <line x1="12" y1="22.08" x2="12" y2="12" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-holoBright mb-2">WebGL 3D Viewport Ready</span>
+                  <button type="button" class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <span>Launch Interactive 3D View</span>
+                  </button>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <span class="inline-block rounded bg-cyan-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-cyan-700 dark:text-holoBright mb-1">Game Ready • Lowpoly</span>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Metro Train 3D Asset | Game Ready</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">by Nexal 3D</p>
+                </div>
+                <a href="https://sketchfab.com/3d-models/metro-train-animated-game-ready-lowpoly-76a8d700506945bfbc60d2c95b25d3fe" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  Sketchfab ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Sketchfab Card 2: Domestic Goat -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-sketchfab relative aspect-video w-full bg-[#09111E] viewport-grid cursor-pointer group overflow-hidden"
+                   data-skfb-hash="43b17f2d00b44f7db66d8d994b310de0"
+                   data-skfb-title="Domestic Goat 3D Asset | Game Ready - Nexal 3D">
+                <img src="assets/domestic-goat.webp" alt="Domestic Goat 3D Asset | Game Ready - Nexal 3D" loading="lazy" width="800" height="450"
+                     onerror="this.style.display='none'"
+                     class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-300" />
+                <div class="relative z-10 h-full w-full flex flex-col items-center justify-center p-6 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-slate-950/30 text-center">
+                  <div class="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-400/40 bg-cyan-500/15 text-holoBright shadow-inner">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                      <line x1="12" y1="22.08" x2="12" y2="12" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-holoBright mb-2">WebGL 3D Viewport Ready</span>
+                  <button type="button" class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <span>Launch Interactive 3D View</span>
+                  </button>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <span class="inline-block rounded bg-teal-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-teal-700 dark:text-teal-300 mb-1">Rigged &amp; Animated</span>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Domestic Goat 3D Asset | Game Ready</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">by Nexal 3D</p>
+                </div>
+                <a href="https://sketchfab.com/3d-models/domestic-goat-rigged-animated-low-poly-43b17f2d00b44f7db66d8d994b310de0" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  Sketchfab ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Sketchfab Card 3: Realistic Giraffe -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-sketchfab relative aspect-video w-full bg-[#09111E] viewport-grid cursor-pointer group overflow-hidden"
+                   data-skfb-hash="b5f8e30ed5054500aa5b5b24d30066a0"
+                   data-skfb-title="Realistic Giraffe 3D Asset | Game Ready - Nexal 3D">
+                <img src="assets/realistic-giraffe.webp" alt="Realistic Giraffe 3D Asset | Game Ready - Nexal 3D" loading="lazy" width="800" height="450"
+                     onerror="this.style.display='none'"
+                     class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-300" />
+                <div class="relative z-10 h-full w-full flex flex-col items-center justify-center p-6 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-slate-950/30 text-center">
+                  <div class="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-400/40 bg-cyan-500/15 text-holoBright shadow-inner">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                      <line x1="12" y1="22.08" x2="12" y2="12" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-holoBright mb-2">WebGL 3D Viewport Ready</span>
+                  <button type="button" class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <span>Launch Interactive 3D View</span>
+                  </button>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <span class="inline-block rounded bg-sky-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-sky-700 dark:text-sky-300 mb-1">Animation Pack</span>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Realistic Giraffe 3D Asset | Game Ready</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">by Nexal 3D</p>
+                </div>
+                <a href="https://sketchfab.com/3d-models/giraffe-animation-pack-b5f8e30ed5054500aa5b5b24d30066a0" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  Sketchfab ↗
+                </a>
+              </div>
+            </article>
+
+            <!-- Sketchfab Card 4: Domestic Cat -->
+            <article class="rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard overflow-hidden shadow-sm flex flex-col">
+              <div class="lite-sketchfab relative aspect-video w-full bg-[#09111E] viewport-grid cursor-pointer group overflow-hidden"
+                   data-skfb-hash="7510ec711d204b5788262c6d5eb678ed"
+                   data-skfb-title="Domestic Cat 3D Asset | Game Ready - Nexal 3D">
+                <img src="assets/domestic-cat.webp" alt="Domestic Cat 3D Asset | Game Ready - Nexal 3D" loading="lazy" width="800" height="450"
+                     onerror="this.style.display='none'"
+                     class="absolute inset-0 w-full h-full object-cover opacity-80 group-hover:scale-105 transition-transform duration-300" />
+                <div class="relative z-10 h-full w-full flex flex-col items-center justify-center p-6 bg-gradient-to-t from-slate-950/90 via-slate-950/45 to-slate-950/30 text-center">
+                  <div class="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl border border-cyan-400/40 bg-cyan-500/15 text-holoBright shadow-inner">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z" />
+                      <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                      <line x1="12" y1="22.08" x2="12" y2="12" />
+                    </svg>
+                  </div>
+                  <span class="font-mono text-[11px] uppercase tracking-wider text-holoBright mb-2">WebGL 3D Viewport Ready</span>
+                  <button type="button" class="inline-flex items-center gap-2 rounded-full bg-cyan-500 group-hover:bg-holoBright px-5 py-2.5 text-xs font-bold text-slate-950 shadow-lg transition">
+                    <span>Launch Interactive 3D View</span>
+                  </button>
+                </div>
+              </div>
+              <div class="p-5 flex items-center justify-between gap-4">
+                <div>
+                  <span class="inline-block rounded bg-indigo-500/10 px-2 py-0.5 font-mono text-[11px] font-semibold text-indigo-700 dark:text-indigo-300 mb-1">Game Ready • Rigged</span>
+                  <h4 class="font-bold text-slate-900 dark:text-white text-base">Domestic Cat 3D Asset | Game Ready</h4>
+                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">by Nexal 3D</p>
+                </div>
+                <a href="https://sketchfab.com/3d-models/domestic-cat-rigged-animated-low-poly-7510ec711d204b5788262c6d5eb678ed" target="_blank" rel="noopener noreferrer" class="shrink-0 rounded-lg border border-slate-200 dark:border-studioBorder px-3 py-1.5 font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright hover:border-cyan-500 transition">
+                  Sketchfab ↗
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 3: NATIVE MARKETPLACE DIRECTORY (6 VERIFIED STOREFRONTS) -->
+    <!-- SECTION 4: VERIFIED MARKETPLACES DIRECTORY (6 STOREFRONTS) -->
     <section id="marketplaces" class="py-16 sm:py-24 border-b border-slate-200 dark:border-studioBorder">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
@@ -266,30 +480,31 @@
             <span class="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-600 dark:text-holoBright">Direct Royalty-Free Licensing</span>
             <h2 class="mt-1.5 text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white">Official Nexal 3D Marketplaces</h2>
             <p class="mt-2 max-w-2xl text-sm sm:text-base text-slate-600 dark:text-slate-300">
-              Choose your preferred stock footage or 3D asset platform below for instant commercial downloads from Nexal 3D.
+              Select your preferred stock footage or 3D asset platform below for instant commercial downloads from Nexal 3D.
             </p>
           </div>
 
-          <!-- Category Filter Tabs -->
+          <!-- Interactive Category Filter Pills -->
           <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Nexal 3D Marketplaces">
             <button type="button" data-filter="all" class="market-filter active rounded-xl border border-cyan-600 dark:border-holoCyan bg-cyan-600 dark:bg-holoCyan px-4 py-2 text-xs font-bold text-white dark:text-slate-950 transition">
-              All Stores (6)
+              All Marketplaces (6)
             </button>
             <button type="button" data-filter="video" class="market-filter rounded-xl border border-slate-300 dark:border-studioBorder bg-white dark:bg-studioCard px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:border-cyan-500 transition">
-              4K Video &amp; Alpha Loops
+              4K Video &amp; Alpha VFX
             </button>
             <button type="button" data-filter="models" class="market-filter rounded-xl border border-slate-300 dark:border-studioBorder bg-white dark:bg-studioCard px-4 py-2 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:border-cyan-500 transition">
-              3D Rigged Models (.blend / .fbx)
+              Rigged 3D Models (.blend / FBX)
             </button>
           </div>
         </div>
 
         <!-- 3-Column Responsive Grid -->
         <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-          
+
           <!-- 1. Pond5 — Nexal 3D -->
           <article data-type="video" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/pond5-thumb.webp" alt="Pond5 - Nexal 3D 4K Alpha VFX Loops" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-cyan-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-cyan-700 dark:text-holoBright">4K Alpha .MOV</span>
                 <span class="font-mono text-xs text-slate-400">Video &amp; VFX</span>
@@ -310,6 +525,7 @@
           <!-- 2. Adobe Stock — Nexal 3D -->
           <article data-type="video" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/adobestock-thumb.webp" alt="Adobe Stock - Nexal 3D Medical Animations" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-teal-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-teal-700 dark:text-teal-300">4K Video &amp; Stills</span>
                 <span class="font-mono text-xs text-slate-400">Creative Cloud</span>
@@ -330,6 +546,7 @@
           <!-- 3. Shutterstock — Nexal 3D -->
           <article data-type="video" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/shutterstock-thumb.webp" alt="Shutterstock - Nexal 3D Commercial 4K Footage" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-blue-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-blue-700 dark:text-blue-300">4K Footage</span>
                 <span class="font-mono text-xs text-slate-400">Commercial Stock</span>
@@ -350,6 +567,7 @@
           <!-- 4. iStock — Nexal 3D -->
           <article data-type="video" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/istock-thumb.webp" alt="iStock - Nexal 3D Healthcare & Anatomy Stock" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-indigo-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-indigo-700 dark:text-indigo-300">Healthcare &amp; Tech</span>
                 <span class="font-mono text-xs text-slate-400">Getty / iStock</span>
@@ -370,6 +588,7 @@
           <!-- 5. Fab — Nexal 3D -->
           <article data-type="models" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/fab-thumb.webp" alt="Fab - Nexal 3D Game Ready Rigged Assets" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-sky-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-sky-700 dark:text-sky-300">UE5 &amp; Unity FBX</span>
                 <span class="font-mono text-xs text-slate-400">Real-Time 3D</span>
@@ -390,6 +609,7 @@
           <!-- 6. BlenderKit — Nexal 3D -->
           <article data-type="models" class="market-card flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 shadow-sm hover:border-cyan-500/60 transition">
             <div>
+              <img src="assets/blenderkit-thumb.webp" alt="BlenderKit - Nexal 3D Native .blend Assets" loading="lazy" width="800" height="450" onerror="this.style.display='none'" class="w-full h-40 object-cover rounded-xl mb-4 bg-slate-950" />
               <div class="flex items-center justify-between gap-2 mb-3">
                 <span class="rounded-md bg-amber-500/10 px-2.5 py-1 font-mono text-[11px] font-semibold text-amber-700 dark:text-amber-300">Native .blend</span>
                 <span class="font-mono text-xs text-slate-400">Cycles &amp; Eevee</span>
@@ -411,8 +631,8 @@
       </div>
     </section>
 
-    <!-- SECTION 4: PRODUCTION STANDARDS & FILE COMPATIBILITY -->
-    <section id="specifications" class="py-16 sm:py-24 border-b border-slate-200 dark:border-studioBorder bg-slate-100/70 dark:bg-[#080D17]">
+    <!-- SECTION 5: PRODUCTION STANDARDS & FILE COMPATIBILITY -->
+    <section id="specs" class="py-16 sm:py-24 border-b border-slate-200 dark:border-studioBorder bg-slate-100/70 dark:bg-[#080D17]">
       <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl">
           <span class="font-mono text-xs font-semibold uppercase tracking-widest text-cyan-600 dark:text-holoBright">Technical Architecture</span>
@@ -446,7 +666,7 @@
             <div class="font-mono text-xs font-semibold text-cyan-600 dark:text-holoBright">3D RIGS &amp; MESHES</div>
             <div class="mt-1.5 text-lg font-bold text-slate-900 dark:text-white">.blend &amp; .fbx Ready</div>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-              Clean quad topology, non-overlapping UVs, PBR textures, and 26+ rigged animal &amp; anatomical skeletons.
+              Clean quad/low-poly topology, non-overlapping UVs, PBR textures, and 26+ rigged animal &amp; anatomical skeletons.
             </p>
           </div>
 
@@ -461,7 +681,7 @@
       </div>
     </section>
 
-    <!-- SECTION 5: DIRECT STUDIO COMMISSION FORM -->
+    <!-- SECTION 6: DIRECT STUDIO COMMISSION FORM -->
     <section id="commission" class="py-16 sm:py-24">
       <div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <div class="rounded-3xl border border-slate-200 dark:border-studioBorder bg-white dark:bg-studioCard p-6 sm:p-10 shadow-sm">
@@ -555,7 +775,7 @@
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- SECTION 7: FOOTER -->
   <footer class="border-t border-slate-200 dark:border-studioBorder bg-white dark:bg-[#05080E] py-12">
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
@@ -610,7 +830,41 @@
         link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
       });
 
-      // 3. Marketplace Category Filter
+      // 3. Click-to-Load YouTube Lite Cards (Zero iframes on initial load)
+      document.querySelectorAll('.lite-youtube').forEach(card => {
+        card.addEventListener('click', () => {
+          const videoId = card.getAttribute('data-yt-id');
+          const videoTitle = card.getAttribute('data-yt-title') || 'Nexal 3D Showreel';
+          const iframe = document.createElement('iframe');
+          iframe.className = 'w-full h-full border-0';
+          iframe.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1&rel=0`;
+          iframe.title = `${videoTitle} - Nexal 3D`;
+          iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+          iframe.allowFullscreen = true;
+          card.innerHTML = '';
+          card.classList.remove('cursor-pointer', 'group');
+          card.appendChild(iframe);
+        }, { once: true });
+      });
+
+      // 4. Click-to-Load Sketchfab Interactive 3D Viewers (Zero WebGL overhead until clicked)
+      document.querySelectorAll('.lite-sketchfab').forEach(card => {
+        card.addEventListener('click', () => {
+          const modelHash = card.getAttribute('data-skfb-hash');
+          const modelTitle = card.getAttribute('data-skfb-title') || 'Nexal 3D Interactive Model';
+          const iframe = document.createElement('iframe');
+          iframe.className = 'w-full h-full border-0';
+          iframe.src = `https://sketchfab.com/models/${modelHash}/embed?autostart=1&ui_theme=dark`;
+          iframe.title = modelTitle;
+          iframe.allow = 'autoplay; fullscreen; xr-spatial-tracking';
+          iframe.allowFullscreen = true;
+          card.innerHTML = '';
+          card.classList.remove('cursor-pointer', 'group');
+          card.appendChild(iframe);
+        }, { once: true });
+      });
+
+      // 5. Marketplace Category Filter
       const filterButtons = document.querySelectorAll('.market-filter');
       const marketCards = document.querySelectorAll('.market-card');
 
@@ -636,7 +890,7 @@
         });
       });
 
-      // 4. Safe Clipboard Copy Helper (iFrame compatible)
+      // 6. Safe Clipboard Copy Helper (iFrame compatible)
       function copyToClipboard(text) {
         const textarea = document.createElement('textarea');
         textarea.value = text;
@@ -652,7 +906,7 @@
         document.body.removeChild(textarea);
       }
 
-      // 5. Commission Form Handler & Brief Generator
+      // 7. Commission Form Handler & Brief Generator
       const commissionForm = document.getElementById('commission-form');
       const copyOnlyBtn = document.getElementById('copy-only-btn');
       const confirmationBox = document.getElementById('commission-confirmation');
@@ -694,244 +948,6 @@
       copyOnlyBtn.addEventListener('click', () => {
         handleBriefAction();
       });
-
-      // 6. Native HTML5 Canvas Showreel Render Pass Visualizer
-      const canvas = document.getElementById('showreel-canvas');
-      const ctx = canvas.getContext('2d');
-      const stageLabel = document.getElementById('stage-label');
-      const stageMeta = document.getElementById('stage-meta');
-      const togglePlaybackBtn = document.getElementById('toggle-playback');
-      const passButtons = document.querySelectorAll('.pass-btn');
-
-      let currentPass = 'alpha';
-      let isPlaying = true;
-      let frame = 0;
-
-      const passMeta = {
-        alpha: {
-          label: 'NEXAL_3D_ANATOMICAL_ALPHA_4K.MOV',
-          meta: '3840×2160 • RGBA • PRE-KEYED'
-        },
-        topology: {
-          label: 'NEXAL_3D_SKELETAL_RIG_TOPOLOGY.BLEND',
-          meta: 'CLEAN QUAD MESH • 4K PBR • RIGGED'
-        },
-        rehab: {
-          label: 'NEXAL_3D_VR_REHAB_CYCLE_60FPS.MOV',
-          meta: '180° MULTI-VIEW • SEAMLESS LOOP'
-        }
-      };
-
-      passButtons.forEach(btn => {
-        btn.addEventListener('click', () => {
-          currentPass = btn.getAttribute('data-pass');
-          stageLabel.textContent = passMeta[currentPass].label;
-          stageMeta.textContent = passMeta[currentPass].meta;
-
-          passButtons.forEach(b => {
-            b.classList.remove('active', 'border-2', 'border-cyan-500', 'bg-cyan-500/10');
-            b.classList.add('border', 'border-slate-200', 'dark:border-studioBorder', 'bg-white', 'dark:bg-studioCard');
-            const tag = b.querySelector('span');
-            tag.classList.remove('text-cyan-700', 'dark:text-holoBright');
-            tag.classList.add('text-slate-500', 'dark:text-slate-400');
-          });
-
-          btn.classList.add('active', 'border-2', 'border-cyan-500', 'bg-cyan-500/10');
-          btn.classList.remove('border', 'border-slate-200', 'dark:border-studioBorder', 'bg-white', 'dark:bg-studioCard');
-          const activeTag = btn.querySelector('span');
-          activeTag.classList.add('text-cyan-700', 'dark:text-holoBright');
-          activeTag.classList.remove('text-slate-500', 'dark:text-slate-400');
-        });
-      });
-
-      togglePlaybackBtn.addEventListener('click', () => {
-        isPlaying = !isPlaying;
-        togglePlaybackBtn.textContent = isPlaying ? 'Pause' : 'Play';
-      });
-
-      function resizeCanvas() {
-        const rect = canvas.parentElement.getBoundingClientRect();
-        const dpr = window.devicePixelRatio || 1;
-        canvas.width = rect.width * dpr;
-        canvas.height = rect.height * dpr;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      }
-
-      window.addEventListener('resize', resizeCanvas);
-      resizeCanvas();
-
-      function drawShowreel() {
-        const rect = canvas.parentElement.getBoundingClientRect();
-        const w = rect.width;
-        const h = rect.height;
-        const cx = w / 2;
-        const cy = h / 2;
-
-        ctx.clearRect(0, 0, w, h);
-
-        // Alpha transparency grid subtle backdrop
-        const gridSize = 20;
-        ctx.fillStyle = 'rgba(255, 255, 255, 0.025)';
-        for (let gx = 0; gx < w; gx += gridSize) {
-          for (let gy = 0; gy < h; gy += gridSize) {
-            if (((gx / gridSize) + (gy / gridSize)) % 2 === 0) {
-              ctx.fillRect(gx, gy, gridSize, gridSize);
-            }
-          }
-        }
-
-        if (currentPass === 'alpha') {
-          // Anatomical muscular fiber wave & pulse pass
-          const span = Math.min(w * 0.72, 620);
-          const startX = cx - span / 2;
-          const endX = cx + span / 2;
-
-          for (let strand = 0; strand < 2; strand++) {
-            ctx.beginPath();
-            for (let x = startX; x <= endX; x += 4) {
-              const t = (x - startX) / span;
-              const env = Math.sin(t * Math.PI);
-              const phase = strand * Math.PI;
-              const y = cy + Math.sin(t * 9 + frame * 0.045 + phase) * 56 * env;
-              if (x === startX) ctx.moveTo(x, y);
-              else ctx.lineTo(x, y);
-            }
-            ctx.strokeStyle = strand === 0 ? '#22D3EE' : '#14B8A6';
-            ctx.lineWidth = 3;
-            ctx.stroke();
-          }
-
-          for (let x = startX + 16; x < endX - 16; x += 20) {
-            const t = (x - startX) / span;
-            const env = Math.sin(t * Math.PI);
-            const y1 = cy + Math.sin(t * 9 + frame * 0.045) * 56 * env;
-            const y2 = cy + Math.sin(t * 9 + frame * 0.045 + Math.PI) * 56 * env;
-
-            ctx.beginPath();
-            ctx.moveTo(x, y1);
-            ctx.lineTo(x, y2);
-            ctx.strokeStyle = 'rgba(34, 211, 238, 0.25)';
-            ctx.lineWidth = 1;
-            ctx.stroke();
-
-            ctx.fillStyle = '#22D3EE';
-            ctx.beginPath();
-            ctx.arc(x, y1, 2.5, 0, Math.PI * 2);
-            ctx.fill();
-          }
-        } else if (currentPass === 'topology') {
-          // Rotating 3D Skeletal / Anatomical Cage Mesh
-          const radius = Math.min(w, h) * 0.3;
-          const rings = 7;
-          const segments = 14;
-          const rotY = frame * 0.018;
-
-          for (let r = 1; r < rings; r++) {
-            const phi = (r / rings) * Math.PI;
-            const ringY = Math.cos(phi) * radius;
-            const ringR = Math.sin(phi) * radius * 0.72;
-
-            ctx.beginPath();
-            for (let s = 0; s <= segments; s++) {
-              const theta = (s / segments) * Math.PI * 2 + rotY;
-              const x3d = Math.cos(theta) * ringR;
-              const z3d = Math.sin(theta) * ringR;
-              const scale = 3.4 / (3.4 + z3d / radius);
-              const px = cx + x3d * scale;
-              const py = cy + ringY * scale;
-              if (s === 0) ctx.moveTo(px, py);
-              else ctx.lineTo(px, py);
-            }
-            ctx.strokeStyle = 'rgba(34, 211, 238, 0.55)';
-            ctx.lineWidth = 1.4;
-            ctx.stroke();
-          }
-
-          for (let s = 0; s < segments; s++) {
-            const theta = (s / segments) * Math.PI * 2 + rotY;
-            ctx.beginPath();
-            for (let r = 0; r <= rings; r++) {
-              const phi = (r / rings) * Math.PI;
-              const ringY = Math.cos(phi) * radius;
-              const ringR = Math.sin(phi) * radius * 0.72;
-              const x3d = Math.cos(theta) * ringR;
-              const z3d = Math.sin(theta) * ringR;
-              const scale = 3.4 / (3.4 + z3d / radius);
-              const px = cx + x3d * scale;
-              const py = cy + ringY * scale;
-              if (r === 0) ctx.moveTo(px, py);
-              else ctx.lineTo(px, py);
-            }
-            ctx.strokeStyle = 'rgba(20, 184, 166, 0.4)';
-            ctx.lineWidth = 1.2;
-            ctx.stroke();
-          }
-        } else if (currentPass === 'rehab') {
-          // Articulated Biomechanical Joint & Range-of-Motion Arc
-          const arcRadius = Math.min(w, h) * 0.32;
-          const swing = Math.sin(frame * 0.04) * 0.65;
-
-          // Range of motion protractor arc
-          ctx.beginPath();
-          ctx.arc(cx, cy + 25, arcRadius, Math.PI + 0.4, Math.PI * 2 - 0.4);
-          ctx.strokeStyle = 'rgba(34, 211, 238, 0.28)';
-          ctx.lineWidth = 2;
-          ctx.setLineDash([6, 6]);
-          ctx.stroke();
-          ctx.setLineDash([]);
-
-          // Base segment
-          const jointX = cx;
-          const jointY = cy + 25;
-          const anchorX = cx - arcRadius * 0.75;
-          const anchorY = cy + 25;
-
-          ctx.beginPath();
-          ctx.moveTo(anchorX, anchorY);
-          ctx.lineTo(jointX, jointY);
-          ctx.strokeStyle = '#64748B';
-          ctx.lineWidth = 6;
-          ctx.lineCap = 'round';
-          ctx.stroke();
-
-          // Articulated limb segment
-          const angle = -Math.PI / 2 + swing;
-          const tipX = jointX + Math.cos(angle) * arcRadius;
-          const tipY = jointY + Math.sin(angle) * arcRadius;
-
-          ctx.beginPath();
-          ctx.moveTo(jointX, jointY);
-          ctx.lineTo(tipX, tipY);
-          ctx.strokeStyle = '#22D3EE';
-          ctx.lineWidth = 6;
-          ctx.lineCap = 'round';
-          ctx.stroke();
-
-          // Joint nodes
-          [
-            [anchorX, anchorY, '#94A3B8'],
-            [jointX, jointY, '#14B8A6'],
-            [tipX, tipY, '#22D3EE']
-          ].forEach(([nx, ny, color]) => {
-            ctx.fillStyle = color;
-            ctx.beginPath();
-            ctx.arc(nx, ny, 6, 0, Math.PI * 2);
-            ctx.fill();
-          });
-        }
-
-        if (isPlaying) {
-          frame++;
-        }
-        requestAnimationFrame(drawShowreel);
-      }
-
-      window.onload = function () {
-        drawShowreel();
-      };
-      if (document.readyState === 'complete') {
-        drawShowreel();
-      }
     });
   </script>
 </body>
